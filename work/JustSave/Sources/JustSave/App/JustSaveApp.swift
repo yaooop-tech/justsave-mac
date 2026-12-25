@@ -26,7 +26,7 @@ struct JustSaveApp: App {
                 Button("选择保存位置…") { library.chooseDirectory() }.keyboardShortcut("s",modifiers:[.command,.shift])
             }
             CommandGroup(replacing:.help) {
-                Button("设置浏览器右键…") { library.showSetup = true }
+                Button("设置浏览器扩展…") { library.showSetup = true }
             }
         }
     }

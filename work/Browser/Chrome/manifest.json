@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "就存",
   "version": "1.2.2",
-  "description": "右键视频或链接，在 Mac 上查看可用清晰度并选择保存位置。",
+  "description": "在视频或帖子页面点工具栏中的就存图标，在 Mac 上选画质并下载。",
   "minimum_chrome_version": "102",
   "permissions": ["contextMenus", "activeTab", "scripting"],
   "background": { "service_worker": "worker.js", "type": "module" },

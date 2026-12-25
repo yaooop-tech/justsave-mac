@@ -49,7 +49,7 @@ struct ContentView: View {
             }
             ToolbarSpacer(.fixed,placement:.primaryAction)
             ToolbarItemGroup(placement:.primaryAction) {
-                Button("浏览器扩展",systemImage:"puzzlepiece.extension") { library.showSetup = true }.help("设置浏览器右键")
+                Button("浏览器扩展",systemImage:"puzzlepiece.extension") { library.showSetup = true }.help("设置浏览器扩展")
                 Button("下载记录",systemImage:library.activeCount > 0 ? "arrow.down.circle.fill" : "clock.arrow.circlepath") {
                     library.showHistory.toggle()
                 }

@@ -64,7 +64,7 @@ async function inspect(info, tab) {
   const tabId = tab?.id;
   if (!Number.isInteger(tabId) || tabId < 0) return;
   const url = await resolveBrowserTarget(browser, info, tab);
-  if (!handoffURL(url)) return setHint(tabId, "请打开单条视频的网页，或右键点按帖子链接。");
+  if (!handoffURL(url)) return setHint(tabId, "请打开单条视频或帖子，再点就存图标。也可复制链接到应用内。");
 
   try {
     const response = await browser.runtime.sendNativeMessage("org.justsave.mac", { url });

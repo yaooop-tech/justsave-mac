@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "就存",
-  "description": "右键点按视频、网页或链接，或者点按工具栏里的就存图标，在 Mac 上选择画质并保存视频。",
+  "description": "在视频或帖子页面点工具栏中的就存图标，在 Mac 上选画质并下载。",
   "version": "1.2.2",
   "permissions": ["activeTab", "contextMenus", "scripting", "nativeMessaging"],
   "icons": {

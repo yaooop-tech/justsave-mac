@@ -3,31 +3,32 @@
 </p>
 <h1 align="center">就存 · JustSave for Mac</h1>
 <p align="center">
-  <strong>在 Safari 或 Chrome 里右键添加视频，在 Mac 上逐条选画质、一起下载。</strong><br>
-  Right-click a video, choose the quality and save it to your Mac.
+  <strong>粘贴视频网址，或轻点 Safari 扩展。每条视频单独选画质，一起下载。</strong><br>
+  Paste a link or use Safari. Choose the quality for each video and save them together.
 </p>
 <p align="center">
-  简体中文 · <a href="docs/README.en.md"><strong>English</strong></a>　｜　<a href="#快速开始">快速开始</a> · <a href="#浏览器扩展">浏览器扩展</a> · <a href="docs/RESPONSIBLE_USE.md">使用与隐私</a>
+  简体中文 · <a href="docs/README.en.md"><strong>English</strong></a>　｜　<a href="#快速开始">快速开始</a> · <a href="#添加视频">添加视频</a> · <a href="docs/RESPONSIBLE_USE.md">使用与隐私</a>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/context-menu.png" width="720" alt="在模拟 YouTube 彩胶评测页面上右键点按视频，原生菜单高亮显示就存的「下载此视频…」">
+  <a href="https://github.com/yaooop-tech/justsave-mac/releases/download/v1.2.2/JustSave-Demo-1080p120.mp4"><img src="docs/screenshots/preview.webp" width="896" alt="操作模拟。复制 YouTube 网址到就存，或在 Instagram 单条视频页点击 Safari 工具栏中的就存图标。两种方式均在应用内确认下载。"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/yaooop-tech/justsave-mac/releases/download/v1.2.2/JustSave-Demo-1080p120.mp4"><strong>下载高清演示视频</strong></a>　·　27 秒　·　1080p / 120 fps　·　中英字幕
 </p>
 
-**看到想保存的视频，右键选「下载此视频…」。** 就存会把链接送到 Mac 应用，显示封面、时长和可用画质。你可以继续浏览其他网页，已添加的视频和选好的参数都会留在当前列表里。确认后再点下载。
+## 添加视频
 
-> 截图来自实际运行的应用和加载了 Safari 扩展的 WebKit 测试窗口。三张封面均为演示配图。YouTube、Instagram 和哔哩哔哩的帖子、格式和下载进度均为模拟数据。右键菜单的图标显示取决于系统设置。
+先打开单条视频或帖子的详情页。YouTube、微博、哔哩哔哩等网站的播放器可能只显示自己的菜单。用下面任一方式添加视频，都无需在播放器上点右键。
 
-## 浏览器扩展
-
-| 你在网页上看到的内容 | 如何添加 |
+| 演示时间与方式 | 操作 |
 | --- | --- |
-| 视频播放器 | 在画面上点右键，选择带省略号的「下载此视频…」，就能在应用内选画质。 |
-| 信息流里的单条帖子 | 右键点按帖子链接或发布时间。微博弹层里也可以点浏览器工具栏中的就存图标。 |
-| 播放器接管了右键菜单 | 在网页空白处点右键，或直接点就存的工具栏图标。若页面上有多个视频，先打开目标帖子。 |
-| 已复制的多个网址 | 在应用中按 ⌘N 打开「批量添加」，每行粘贴一个网址。也可以直接往窗口里拖链接。 |
+| **00:00　复制网址** | 在浏览器地址栏选中网址，按 ⌘C。切换到就存，在输入框按 ⌘V，再点「添加」或按回车。输入框为空时，也可以直接点「粘贴链接」完成粘贴和解析。 |
+| **00:12　Safari 扩展** | [启用扩展](#2-启用浏览器扩展)后，在视频详情页点 Safari 工具栏中的就存图标。演示中它位于地址栏左侧，实际位置可调整。就存会接收当前页面的链接。 |
 
-Safari 扩展随应用构建，Chrome 扩展可单独加载。两者都将链接交给本机应用处理，使用时需要安装 Mac 端。扩展在你操作时读取当前页面的相关信息，无需申请所有网站的常驻访问权限。
+**确认封面和画质，再点「下载」。** 添加链接会先获取可用画质。若该行显示「解析」，点它继续。要保存多个视频，继续添加即可，先前的选择会保留。也可以按 ⌘N 打开「批量添加」，每行粘贴一个网址。
+
+> 演示以就存的实际窗口为基础。浏览器页面、帖子、网址和下载数据均为模拟，等待时间已缩短。三张照片仅用作示例封面。
 
 ## 每条视频，单独选画质
 
@@ -49,6 +50,15 @@ Safari 扩展随应用构建，Chrome 扩展可单独加载。两者都将链接
 
 蓝紫色进度条表示正在下载，橙色圆点表示正在本机压缩。已完成的项目可以直接点「查看」在访达中定位，无需等其他任务结束。单条任务可以取消或重试，同名文件会自动编号。
 
+<details>
+<summary><strong>全部保存后的列表</strong></summary>
+
+<p align="center">
+  <img src="docs/screenshots/completed.png" width="662" alt="三条视频都已保存，显示各自的文件名、大小和查看按钮">
+</p>
+
+</details>
+
 | 快捷键 | 操作 | 快捷键 | 操作 |
 | --- | --- | --- | --- |
 | ⌘N | 批量添加 | ⇧⌘V | 粘贴并解析 |
@@ -63,7 +73,7 @@ Safari 扩展随应用构建，Chrome 扩展可单独加载。两者都将链接
 
 ### 1. 安装依赖并构建
 
-在 GitHub 的 Releases 里下载 v1.2.2 的 Source code (zip)，解压后在项目根目录运行以下命令。已装好依赖时可以直接从构建命令开始。
+在仓库首页点「Code → Download ZIP」下载含最新说明的源码，解压后在项目根目录运行以下命令。已装好依赖时可以直接从构建命令开始。
 
 ```sh
 brew install python node ffmpeg
@@ -76,13 +86,13 @@ open outputs/就存.app
 
 ### 2. 启用浏览器扩展
 
-点主窗口右上角的拼图按钮，选择浏览器。
+点就存窗口右上角的拼图按钮，选择浏览器。Safari 扩展随应用构建，Chrome 扩展需单独加载。两者都需要 Mac 应用。
 
 <p align="center">
-  <img src="docs/screenshots/extensions.png" width="530" alt="就存的设置浏览器右键窗口，包含 Safari 扩展设置和显示 Chrome 扩展文件夹两个入口">
+  <img src="docs/screenshots/extensions.png" width="530" alt="浏览器扩展设置页，包含 Safari 扩展设置和显示 Chrome 扩展文件夹两个入口">
 </p>
 
-- **Safari**　点「打开 Safari 扩展设置」并勾选「就存」。默认构建使用临时签名，Safari 可能无法启用扩展。如有本机开发签名身份，请退出应用，将环境变量 `SIGN_IDENTITY` 设为对应证书标识后重新构建。
+- **Safari**　点「打开 Safari 扩展设置」并勾选「就存」。默认构建使用临时签名，Safari 可能无法启用扩展。如有本机开发签名身份，请退出应用，将环境变量 `SIGN_IDENTITY` 设为对应证书标识后重新构建。已启用但找不到图标时，可在 Safari 的「显示」菜单中自定义工具栏。
 - **Chrome**　打开 `chrome://extensions`，启用开发者模式，点「加载已解压的扩展程序」，选择 `outputs/Chrome`。保留此目录。首次使用时按浏览器提示允许打开应用。
 - **直接使用 Mac 应用**　无需扩展即可粘贴和拖入链接。在支持 macOS 服务的应用中，还可选中网址，选择「服务 → 用就存打开」。
 

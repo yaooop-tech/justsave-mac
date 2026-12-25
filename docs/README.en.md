@@ -3,30 +3,31 @@
 </p>
 <h1 align="center">JustSave for Mac · 就存</h1>
 <p align="center">
-  <strong>Right-click a video in Safari or Chrome. Pick a quality for each clip and download them together.</strong>
+  <strong>Paste a link or use the Safari extension. Pick a quality for each video and save them together.</strong>
 </p>
 <p align="center">
-  <a href="../README.md">简体中文</a> · English　｜　<a href="#quick-start">Quick start</a> · <a href="#browser-extensions">Browser extensions</a> · <a href="RESPONSIBLE_USE.md#english-summary">Privacy and usage</a>
+  <a href="../README.md">简体中文</a> · English　｜　<a href="#quick-start">Quick start</a> · <a href="#add-a-video">Add a video</a> · <a href="RESPONSIBLE_USE.md#english-summary">Privacy and usage</a>
 </p>
 
 <p align="center">
-  <img src="screenshots/context-menu.png" width="720" alt="The JustSave command is highlighted in the native context menu over a simulated YouTube video about colored vinyl">
+  <a href="https://github.com/yaooop-tech/justsave-mac/releases/download/v1.2.2/JustSave-Demo-1080p120.mp4"><img src="screenshots/preview.webp" width="896" alt="Simulated walkthrough showing a YouTube URL pasted into JustSave, then an Instagram Reel added from the Safari toolbar. Each download starts after confirmation in the Mac app."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/yaooop-tech/justsave-mac/releases/download/v1.2.2/JustSave-Demo-1080p120.mp4"><strong>Download the full demo</strong></a> · 27 seconds · 1080p / 120 fps · Chinese and English captions
 </p>
 
-**Right-click a video or a post link and choose 下载此视频… (Download this video).** JustSave opens the link in the Mac app and shows a preview, duration and available resolutions. Keep browsing and adding clips without losing earlier selections. Downloads start when you confirm.
+## Add a video
 
-> The screenshots show the running app and its Safari extension in a WebKit test window. The cover photos illustrate fictional YouTube, Instagram and Bilibili posts. Formats and progress values are simulated. Menu icons depend on your system settings. The app interface is in Simplified Chinese.
+Open the individual video or post first. Players on YouTube, Weibo and Bilibili may show their own menus. Both methods below work independently of the player's menu.
 
-## Browser extensions
-
-| Where you are | How to add a video |
+| Demo time and method | Steps |
 | --- | --- |
-| Watching a video | Right-click the player. Choose **下载此视频…**, the command with an ellipsis, to open the quality picker in JustSave. |
-| Scrolling through a feed | Right-click a post link or its timestamp. In a Weibo video overlay you can also click the JustSave toolbar icon. |
-| A player replaces the browser menu | Right-click an empty part of the page or use the toolbar icon. If there are several videos, open the individual post first. |
-| You already have several links | Press ⌘N for **批量添加** (Add multiple), then paste one URL per line. You can also drag links into the window. |
+| **00:00　Paste a URL** | Select the full address in your browser and press ⌘C. Switch to JustSave, press ⌘V in the input field, then click **添加** (Add) or press Return. With an empty field, **粘贴链接** (Paste link) pastes and checks the link in one step. |
+| **00:12　Safari extension** | [Enable the extension](#2-enable-your-browser-extension), then click the JustSave icon in Safari’s toolbar on the video page. The demo shows it to the left of the address bar. Its position can vary. Safari sends the page link to JustSave. |
 
-The Safari extension is bundled with the app. The Chrome extension loads separately. Both send links to JustSave on your Mac and require the desktop app. They read relevant page information when you interact with them and do not request permanent access to every site.
+**Check the preview and quality, then click 下载 (Download).** If a row shows **解析** (Inspect), click it to load formats. You can add more videos without losing any selections. Press ⌘N for **批量添加** (Add multiple) and paste one URL per line.
+
+> The walkthrough uses real JustSave windows with simulated web pages, posts, URLs and transfer data. Waiting times are shortened. The three cover photos illustrate fictional videos. The app UI is in Simplified Chinese.
 
 ## Choose a quality for each video
 
@@ -48,6 +49,15 @@ Keep a **YouTube** comparison of colored vinyl in 4K, compress a 30-second **Ins
 
 Blue and purple bars track downloads. Orange dots indicate local compression. Click **查看** (Show in Finder) on a finished item while the others continue. You can cancel or retry individual items. Files with matching names receive a number to keep both copies.
 
+<details>
+<summary><strong>View the completed queue</strong></summary>
+
+<p align="center">
+  <img src="screenshots/completed.png" width="662" alt="All three downloads are saved, each with its filename, size and Show in Finder button">
+</p>
+
+</details>
+
 | Shortcut | Action | Shortcut | Action |
 | --- | --- | --- | --- |
 | ⌘N | Add multiple URLs | ⇧⌘V | Paste and inspect |
@@ -62,7 +72,7 @@ JustSave recognizes individual video links from sites including YouTube, Bilibil
 
 ### 1. Build the app
 
-Download **Source code (zip)** from the v1.2.2 release on GitHub. Extract it and run the following commands in the project directory. Skip the first two commands if your dependencies are ready.
+Choose **Code → Download ZIP** on the repository homepage to get the source with the current guide. Extract it and run the following commands in the project directory. Skip the first two commands if your dependencies are ready.
 
 ```sh
 brew install python node ffmpeg
@@ -75,13 +85,13 @@ Use Python 3.11+, Node.js 22.7+ (24 recommended) and FFmpeg with FFprobe and lib
 
 ### 2. Enable your browser extension
 
-Click the puzzle piece in the top-right corner of the app to open the browser setup panel.
+Click the puzzle piece in the top-right corner of the app to open the browser setup panel. The app includes the Safari extension. Load the Chrome extension separately. Both require the Mac app.
 
 <p align="center">
   <img src="screenshots/extensions.png" width="530" alt="The browser setup panel offers Safari extension settings and a button to reveal the unpacked Chrome extension">
 </p>
 
-- In **Safari**, click **打开 Safari 扩展设置** (Open Safari Extension Settings) and enable **就存**. Safari may reject the default ad hoc signature. If you have a local developer identity, quit the app, set the `SIGN_IDENTITY` environment variable to your certificate identifier and rebuild.
+- In **Safari**, click **打开 Safari 扩展设置** (Open Safari Extension Settings) and enable **就存**. Safari may reject the default ad hoc signature. If you have a local developer identity, quit the app, set the `SIGN_IDENTITY` environment variable to your certificate identifier and rebuild. If the icon is missing after you enable it, choose **View → Customize Toolbar** in Safari.
 - In **Chrome**, open `chrome://extensions`, enable Developer mode, select **Load unpacked** and choose `outputs/Chrome`. Keep the directory in place. Allow Chrome to open the app when prompted.
 - **Without an extension**, paste or drag a link into the app. In apps that support macOS Services, select a URL and choose **Services → 用就存打开** (Open with JustSave).
 

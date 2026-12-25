@@ -42,7 +42,7 @@ async function send(info, tab) {
   if (!Number.isInteger(tabId) || tabId < 0) return;
   const target = { tabId };
   const url = handoffURL(await resolveBrowserTarget(chrome, info, tab));
-  if (!url) return showHint(tabId, "请先打开单条视频的网页，或右键点击帖子链接。");
+  if (!url) return showHint(tabId, "请打开单条视频或帖子，再点就存图标。也可复制链接到应用内。");
 
   // Update the invoking tab with the external protocol. No throwaway tabs,
   // no persistent page access and no background request to the media site.

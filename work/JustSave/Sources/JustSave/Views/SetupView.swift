@@ -11,11 +11,11 @@ struct SetupView: View {
     var body: some View {
         VStack(alignment:.leading,spacing:18) {
             HStack {
-                Text("设置浏览器右键").font(.title2.bold())
+                Text("设置浏览器扩展").font(.title2.bold())
                 Spacer()
                 Button("完成") { dismiss() }.keyboardShortcut(.defaultAction)
             }
-            Text("启用后，右键点按视频、网页或链接，选「下载此视频…」。如果播放器接管了右键，可右键点按网页空白处，或点工具栏里的下载图标。")
+            Text("打开单条视频或帖子，点浏览器工具栏里的「就存」图标。回到就存，确认画质后点「下载」。")
                 .foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
             Divider()
             HStack {
@@ -43,7 +43,7 @@ struct SetupView: View {
             Text("在地址栏输入 chrome://extensions，打开「开发者模式」，点「加载已解压的扩展程序」并选择 Chrome 文件夹。加载后请保留该文件夹。")
                 .foregroundStyle(.secondary).textSelection(.enabled).fixedSize(horizontal:false,vertical:true)
             Divider()
-            Text(hint ?? "也可选中网页地址后右键，在「服务」里选择「用就存打开」。")
+            Text(hint ?? "无需扩展也能添加视频。复制网页地址，在就存窗口中点「粘贴链接」。")
                 .font(.callout).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
         }
         .padding(26).frame(width:512)
