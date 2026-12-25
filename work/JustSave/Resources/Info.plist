@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+    <key>CFBundleDisplayName</key><string>就存</string>
+    <key>CFBundleName</key><string>就存</string>
+    <key>CFBundleExecutable</key><string>JustSave</string>
+    <key>CFBundleIdentifier</key><string>org.justsave.mac</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleVersion</key><string>5</string>
+    <key>CFBundleShortVersionString</key><string>1.2.2</string>
+    <key>CFBundleIconFile</key><string>JustSave.icns</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSDownloadsFolderUsageDescription</key><string>将你选择的视频保存到下载文件夹。</string>
+    <key>NSHumanReadableCopyright</key><string>就存 1.2.2</string>
+    <key>CFBundleURLTypes</key><array><dict>
+        <key>CFBundleTypeRole</key><string>Viewer</string>
+        <key>CFBundleURLName</key><string>org.justsave.mac.inspect</string>
+        <key>CFBundleURLSchemes</key><array><string>justsave-video</string></array>
+    </dict></array>
+    <key>NSServices</key><array><dict>
+        <key>NSMenuItem</key><dict><key>default</key><string>用就存打开</string></dict>
+        <key>NSMessage</key><string>inspectVideo</string>
+        <key>NSPortName</key><string>JustSave</string>
+        <key>NSSendTypes</key><array><string>public.utf8-plain-text</string><string>public.url</string><string>NSStringPboardType</string><string>NSURLPboardType</string></array>
+        <key>NSRequiredContext</key><dict/>
+    </dict></array>
+</dict></plist>

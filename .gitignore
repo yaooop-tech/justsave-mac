@@ -1,0 +1,57 @@
+# Local development, editor and build state
+.DS_Store
+.swiftpm/
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.dSYM/
+*.log
+.env
+.env.*
+
+# Only the application and extension projects belong under work/
+work/*
+!work/JustSave/
+!work/Browser/
+work/JustSave/.build/
+work/JustSave/.swiftpm/
+outputs/
+*.app/
+*.appex/
+*.dmg
+*.pkg
+*.zip
+
+# Signing and local credentials
+*.p8
+*.p12
+*.pfx
+*.key
+*.pem
+*.cer
+*.crt
+*.mobileprovision
+*.provisionprofile
+*.keychain*
+*.der
+*.csr
+*.entitlements.local
+*.xcconfig
+.netrc
+.npmrc
+*.local
+*.har
+cookies.txt
+
+# Downloaded content and local fixtures
+*.mp4
+*.m4a
+*.mov
+*.webm
+*.mkv
+*.m3u8
+*.ts.part
+*.part
+*.ytdl
+*.info.json

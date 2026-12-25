@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "就存",
+  "description": "右键点按视频、网页或链接，或者点按工具栏里的就存图标，在 Mac 上选择画质并保存视频。",
+  "version": "1.2.2",
+  "permissions": ["activeTab", "contextMenus", "scripting", "nativeMessaging"],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "background": { "scripts": ["background.js"], "type": "module" },
+  "action": {
+    "default_title": "用就存打开",
+    "default_icon": "toolbar-icon.svg"
+  }
+}
